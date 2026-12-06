@@ -1,6 +1,6 @@
-import dayX.DayX
+import day1.Day1
 
 fun main() {
-    DayX().solve1()
-    DayX().solve2()
+    Day1().solve1()
+    Day1().solve2()
 }
